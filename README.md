@@ -17,4 +17,4 @@
     If the community grows I mint make a Kickstarter or use my own money to put it on Steam
     Im going to add more rewards for daily rewards offers
   
-    <img width="1912" height="892" alt="Screenshot 2026-11-26 083612" src="https://github.com/user-attachments/assets/2d62db63-be08-497d-ad15-28ab9fc88e01" />  
+<img width="1912" height="892" alt="Screenshot 2026-11-26 083612" src="https://github.com/user-attachments/assets/2d62db63-be08-497d-ad15-28ab9fc88e01" />  
